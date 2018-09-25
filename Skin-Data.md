@@ -41,7 +41,7 @@ name = "skinName"
 
 The ID of a skin that should be used as a template. Defaults to "default"
 
-- `string`, _optional_
+- `string`
 
 ```Lua
 template = "anotherSkinID"
@@ -49,15 +49,15 @@ template = "anotherSkinID"
 
 ## border
 
-- `table`, _optional_
-  - **color** - `table`, _optional_
-    - The default colour
-  - **offset** - `number`, _optional_
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **offset** - `number`
     - Indicates how far the border is offset from or inset in the toast
-  - **size** - `number`, _optional_
+  - **size** - `number`
     - The size
-  - **texture** - `string`, `table`, _optional_
-    - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+  - **texture** - `string`, `table`
+    - A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
 
 ```Lua
 -- defaults
@@ -73,13 +73,13 @@ border = {
 
 The upper text
 
-- `table`, _optional_
-  - **color** - `table`, _optional_
-    - The default colour
-  - **flags** - `string`, _optional_
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **flags** - `string`
     - Font flags that will be passed to `:SetFont` method as the third argument
-  - **shadow** - `boolean`, _optional_
-    - Toggles the text shadow
+  - **shadow** - `boolean`
+    - If true, the text shadow will be enabled
 
 ```Lua
 -- defaults
@@ -94,13 +94,13 @@ title = {
 
 The lower text
 
-- `table`, _optional_
-  - **color** - `table`, _optional_
-    - The default colour
-  - **flags** - `string`, _optional_
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **flags** - `string`
     - Font flags that will be passed to `:SetFont` method as the third argument
-  - **shadow** - `boolean`, _optional_
-    - Toggles the text shadow
+  - **shadow** - `boolean`
+    - If true, the text shadow will be enabled
 
 ```Lua
 -- defaults
@@ -115,8 +115,8 @@ text = {
 
 The texture that is used as the bonus completion indicator in scenarios
 
-- `table`, _optional_
-  - **hidden** - `boolean`, _optional_
+- `table`
+  - **hidden** - `boolean`
     - If true, the texture will be permanently hidden
 
 ```Lua
@@ -130,8 +130,8 @@ bonus = {
 
 The texture that is used as the legendary item indicator
 
-- `table`, _optional_
-  - **hidden** - `boolean`, _optional_
+- `table`
+  - **hidden** - `boolean`
     - If true, the texture will be permanently hidden
 
 ```Lua
@@ -143,8 +143,8 @@ dragon = {
 
 ## icon
 
-- `table`, _optional_
-  - **tex_coords** - `table`, _optional_
+- `table`
+  - **tex_coords** - `table`
     - Arguments passed to `:SetTexCoord` method
 
 ```Lua
@@ -156,15 +156,15 @@ icon = {
 
 ## icon_border
 
-- `table`, _optional_
-  - **color** - `table`, _optional_
-    - The default colour
-  - **offset** - `number`, _optional_
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **offset** - `number`
     - Indicates how far the border is offset from or inset in the icon
-  - **size** - `number`, _optional_
+  - **size** - `number`
     - The size
-  - **texture** - `string`, `table`, _optional_
-    - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+  - **texture** - `string`, `table`
+    - A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
 
 ```Lua
 -- defaults
@@ -180,13 +180,13 @@ icon_border = {
 
 The texture that is used as the quest item indicator
 
-- `table`, _optional_
-  - **hidden** - `boolean`, _optional_
+- `table`
+  - **hidden** - `boolean`
     - If true, the texture will be permanently hidden
-  - **tex_coords** - `table`, _optional_
+  - **tex_coords** - `table`
     - Arguments passed to `:SetTexCoord` method
-  - **texture** - `string`, `table`, _optional_
-    - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+  - **texture** - `string`, `table`
+    - A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
 
 ```Lua
 -- defaults
@@ -201,13 +201,13 @@ icon_highlight = {
 
 The icon's lower text
 
-- `table`, _optional_
-  - **color** - `table`, _optional_
-    - The default colour
-  - **flags** - `string`, _optional_
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **flags** - `string`
     - Font flags that will be passed to `:SetFont` method as the third argument
-  - **shadow** - `boolean`, _optional_
-    - Toggles the text shadow
+  - **shadow** - `boolean`
+    - If true, the text shadow will be enabled
 
 ```Lua
 -- defaults
@@ -222,13 +222,13 @@ icon_text_1 = {
 
 The icon's upper text
 
-- `table`, _optional_
-  - **color** - `table`, _optional_
-    - The default colour
-  - **flags** - `string`, _optional_
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **flags** - `string`
     - Font flags that will be passed to `:SetFont` method as the third argument
-  - **shadow** - `boolean`, _optional_
-    - Toggles the text shadow
+  - **shadow** - `boolean`
+    - If true, the text shadow will be enabled
 
 ```Lua
 -- defaults
@@ -243,8 +243,8 @@ icon_text_2 = {
 
 The texture that is used as the heroic difficulty indicator
 
-- `table`, _optional_
-  - **hidden** - `boolean`, _optional_
+- `table`
+  - **hidden** - `boolean`
     - If true, the texture will be permanently hidden
 
 ```Lua
@@ -258,20 +258,118 @@ skull = {
 
 The small frames that are used to display additional rewards
 
-- `table`, _optional_
-  - **mask** - `string`, _optional_
-    - The mask applied to the slot's icon
-  - **tex_coords** - `table`, _optional_
+- `table`
+  - **tex_coords** - `table`
     - Arguments passed to `:SetTexCoord` method of the slot's icon
-  - **texture** - `string`, _optional_
-    - The border texture
 
 ```Lua
 -- defaults
 slot = {
-    mask = "Interface\\CHARACTERFRAME\\TempPortraitAlphaMaskSmall",
-    tex_coords = {28 / 128, 100 / 128, 28 / 128, 100 / 128},
-    texture = "Interface\\AddOns\\ls_Toasts\\assets\\slot-border",
+    tex_coords = {4 / 64, 60 / 64, 4 / 64, 60 / 64}
+},
+```
+
+## slot_border
+
+The slot frame's border texture
+
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **offset** - `number`
+    - Indicates how far the border is offset from or inset in the toast
+  - **size** - `number`
+    - The size
+  - **texture** - `string`, `table`
+    - A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+
+```Lua
+-- defaults
+slot_border = {
+  color = {1, 1, 1},
+  offset = -4,
+  size = 16,
+  texture = "Interface\\AddOns\\ls_Toasts\\assets\\icon-border",
+},
+```
+
+## glow
+
+The glow texture that flashes when the toast appears on the screen
+
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **texture** - `string`, `table`
+    - A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+  - **tex_coords** - `table`
+    - Arguments passed to `:SetTexCoord` method
+  - **size** - `table`
+    - A table will be unpacked and passed to `:SetSize` method
+  - **point** - `table`
+    - Arguments passed to `:SetPoint` method
+    - **p** - `string`
+      - The point of the texture
+    - **rP** - `string`
+      - The point of the toast
+    - **x** - `number`
+      - The x-offset
+    - **y** - `number`
+      - The y-offset
+
+```Lua
+-- defaults
+glow = {
+  color = {1, 1, 1},
+  texture = "Interface\\AchievementFrame\\UI-Achievement-Alert-Glow",
+  tex_coords = {5 / 512, 395 / 512, 5 / 256, 167 / 256},
+  size = {318, 152},
+  point = {
+    p = "CENTER",
+    rP = "CENTER",
+    x = 0,
+    y = 0,
+  },
+},
+```
+
+## shine
+
+The texture that slides from left to right when the toast appears on the screen
+
+- `table`
+  - **color** - `table`
+    - Arguments passed to `:SetVertexColor` method
+  - **texture** - `string`, `table`
+    - A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+  - **tex_coords** - `table`
+    - Arguments passed to `:SetTexCoord` method
+  - **size** - `table`
+    - A table will be unpacked and passed to `:SetSize` method
+  - **point** - `table`
+    - Arguments passed to `:SetPoint` method
+    - **p** - `string`
+      - The point of the texture
+    - **rP** - `string`
+      - The point of the toast
+    - **x** - `number`
+      - The x-offset
+    - **y** - `number`
+      - The y-offset
+
+```Lua
+-- defaults
+shine = {
+  color = {1, 1, 1},
+  texture = "Interface\\AchievementFrame\\UI-Achievement-Alert-Glow",
+  tex_coords = {403 / 512, 465 / 512, 14 / 256, 62 / 256},
+  size = {66, 52},
+  point = {
+    p = "BOTTOMLEFT",
+    rP = "BOTTOMLEFT",
+    x = 0,
+    y = -2,
+  },
 },
 ```
 
@@ -279,88 +377,25 @@ slot = {
 
 The background texture
 
-- `table`, _optional_
-  - **alliance** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **archaeology** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **collection** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **default** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **dungeon** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **horde** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **legendary** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **legion** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **recipe** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **store** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **transmog** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **upgrade** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
-  - **worldquest** - `table`, _optional_
-    - **texture** - `string`, `table`, _optional_
-      - The texture. A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+- `table`
+  - **default** - `table`
+    - **color** - `table`
+      - The default colour
+    - **texture** - `string`, `table`
+      - A string will be passed to `:SetTexture` method, a table will be unpacked and passed to `:SetColorTexture` method
+    - **tex_coords** - `table`
+      - Arguments passed to `:SetTexCoord` method
+    - **tile** - `boolean`
+      - If true, texture tiling will be enabled
 
 ```Lua
 -- defaults
 bg = {
-    alliance = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-alliance",
-    },
-    archaeology = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-archaeology",
-    },
-    collection = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-collection",
-    },
     default = {
+        color = {1, 1, 1},
         texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-default",
-    },
-    dungeon = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-dungeon",
-    },
-    horde = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-horde",
-    },
-    legendary = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-legendary",
-    },
-    legion = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-legion",
-    },
-    recipe = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-recipe",
-    },
-    store = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-store",
-    },
-    transmog = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-transmog",
-    },
-    upgrade = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-upgrade",
-    },
-    worldquest = {
-        texture = "Interface\\AddOns\\ls_Toasts\\assets\\toast-bg-worldquest",
+        tex_coords = {1 / 512, 449 / 512, 1 / 128, 97 / 128},
+        tile = false,
     },
 }
 ```
